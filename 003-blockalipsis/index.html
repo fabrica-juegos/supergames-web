@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blockalipsis · SuperGames</title>
+<meta name="description" content="Coloca piezas en el tablero, completa líneas y filas para borrarlas y encadena combinaciones antes de que el espacio se acabe.">
+<meta property="og:title" content="Blockalipsis">
+<meta property="og:description" content="Coloca piezas en el tablero, completa líneas y filas para borrarlas y encadena combinaciones antes de que el espacio se acabe.">
+<meta property="og:image" content="https://supergames.supertools.cl/003-blockalipsis/img/captura-1.webp">
+<link rel="icon" href="img/icono.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cobalto:#2B3BFF;--sol:#FFD23F;--chicle:#FF5FA2;--menta:#2EE6A6;--tinta:#1A1446;--lila:#EEF0FF;--blanco:#fff;
+    --borde:3px solid var(--tinta);--sombra:6px 6px 0 var(--tinta);--titulo:"Dela Gothic One",system-ui,sans-serif;--texto:"Lexend",system-ui,sans-serif;
+    --color-juego:#2EE6A6}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:var(--texto);font-size:17px;line-height:1.6;color:var(--tinta);background:var(--lila)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--sol);outline-offset:3px;border-radius:6px}
+  h1,h2{font-family:var(--titulo);font-weight:400;line-height:1.05;margin:0}
+  .barra{max-width:1120px;margin:0 auto;padding:22px 24px;display:flex;justify-content:space-between}
+  .barra a{font-family:var(--titulo);text-decoration:none;font-size:20px}
+  .hero{background:var(--color-juego);border-bottom:var(--borde)}
+  .hero-cuerpo{max-width:1120px;margin:0 auto;padding:24px 24px 64px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center}
+  .icono{width:160px;height:160px;border-radius:36px;border:var(--borde);box-shadow:var(--sombra)}
+  h1{font-size:clamp(44px,7vw,88px);color:var(--sol);-webkit-text-stroke:2px var(--tinta);paint-order:stroke fill;text-shadow:4px 4px 0 var(--tinta)}
+  .bajada{font-size:20px;max-width:46ch;margin:12px 0 24px}
+  .tiendas{display:flex;flex-wrap:wrap;gap:14px}
+  .boton{display:inline-block;background:var(--sol);font-weight:700;text-decoration:none;padding:12px 22px;border:var(--borde);border-radius:14px;box-shadow:var(--sombra)}
+  .boton.apagado{background:var(--blanco);box-shadow:none;opacity:.75}
+  .seccion{max-width:1120px;margin:0 auto;padding:72px 24px}
+  .seccion h2{font-size:clamp(30px,4vw,44px);margin-bottom:24px}
+  .capturas{display:flex;gap:20px;overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory}
+  .capturas img,.capturas video{height:520px;border-radius:24px;border:var(--borde);box-shadow:var(--sombra);scroll-snap-align:start}
+  .datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .datos div{background:var(--blanco);border:var(--borde);border-radius:18px;padding:20px}
+  footer{max-width:1120px;margin:0 auto;padding:32px 24px;display:flex;flex-wrap:wrap;gap:20px;font-size:15px}
+  @media (max-width:700px){.hero-cuerpo{grid-template-columns:1fr}.icono{width:112px;height:112px}.capturas img,.capturas video{height:420px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="barra"><a href="/">SuperGames</a></div>
+  <div class="hero-cuerpo">
+    <img class="icono" src="img/icono.webp" alt="Ícono de Blockalipsis" width="160" height="160">
+    <div>
+      <h1>Blockalipsis</h1>
+      <p class="bajada">Coloca piezas en el tablero, completa líneas y filas para borrarlas y encadena combinaciones antes de que el espacio se acabe.</p>
+      <div class="tiendas">
+        <!-- Enlace real solo si el juego ya está público en esa tienda; si no, deja la versión «apagado». -->
+        <span class="boton apagado" aria-disabled="true">Próximamente</span>
+        <span class="boton apagado" aria-disabled="true">Próximamente</span>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="seccion" aria-labelledby="t-capturas">
+    <h2 id="t-capturas">Así se juega</h2>
+    <div class="capturas">
+      <img src="img/captura-1.webp" alt="Captura de Blockalipsis 1" loading="lazy">
+      <img src="img/captura-2.webp" alt="Captura de Blockalipsis 2" loading="lazy">
+      <img src="img/captura-3.webp" alt="Captura de Blockalipsis 3" loading="lazy">
+      <img src="img/captura-4.webp" alt="Captura de Blockalipsis 4 (pantalla de victoria)" loading="lazy">
+    </div>
+  </section>
+  <section class="seccion" aria-labelledby="t-juego">
+    <h2 id="t-juego">El juego</h2>
+    <p>Blockalipsis es un puzzle espacial de piezas: arrastra cada pieza al tablero de 10x10, arma filas y columnas completas para borrarlas y encadena múltiples borrados de una para multiplicar tu puntaje. Los niveles proponen metas de puntaje cada vez más exigentes, y los comodines te salvan cuando el tablero se aprieta. Una partida rápida, fácil de aprender y difícil de soltar.</p>
+    <div class="datos">
+      <div><strong>Género</strong><br>Puzzle de bloques</div>
+      <div><strong>Gratis</strong><br>Con anuncios. Puedes quitarlos con una compra única.</div>
+      <div><strong>Sin pagar para ganar</strong><br>Todo se consigue jugando.</div>
+      <div><strong>Edad</strong><br>Para mayores de 13 años.</div>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="/#privacidad">Privacidad</a>
+  <a href="mailto:soporte@supertools.cl?subject=Blockalipsis">Soporte: soporte@supertools.cl</a>
+  <a href="prensa.zip">Kit de prensa</a>
+  <span>© 2026 SuperGames, un estudio de <a href="https://supertools.cl">Supertools</a></span>
+</footer>
+</body>
+</html>

@@ -68,8 +68,9 @@
 
   .juegos{background:var(--tinta);color:var(--blanco)}
   .juegos .seccion{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-  .ranura{border:3px dashed rgba(255,255,255,.45);border-radius:28px;padding:40px;text-align:center}
-  .ranura .icono{width:120px;height:120px;margin:0 auto 20px;border-radius:28px;
+  .lista-juegos{display:flex;flex-direction:column;gap:24px}
+  .ranura{display:block;border:3px dashed rgba(255,255,255,.45);border-radius:28px;padding:40px;text-align:center;text-decoration:none;color:inherit}
+  .ranura .icono{width:120px;height:120px;margin:0 auto 20px;border-radius:28px;display:block;
     background:conic-gradient(var(--sol) 0 25%,var(--chicle) 0 50%,var(--menta) 0 75%,var(--cobalto) 0);
     border:3px solid var(--blanco)}
   .ranura h3{font-size:26px}
@@ -166,14 +167,21 @@
 
   <div class="juegos" id="juegos">
     <section class="seccion" aria-labelledby="t-juegos">
-      <div>
-        <h2 id="t-juegos">Nuestros juegos</h2>
-        <p class="intro">Estamos terminando el primero. Cuando salga, lo vas a encontrar aquí con sus enlaces a Google Play y a la App Store.</p>
-      </div>
       <div class="ranura">
-        <div class="icono" aria-hidden="true"></div>
-        <h3>Nuestro primer juego</h3>
-        <p>En desarrollo para Android y iPhone</p>
+        <h2 id="t-juegos">Nuestros juegos</h2>
+        <p class="intro">Los dos primeros están en prueba interna. Cuando salgan, los vas a encontrar aquí con sus enlaces a Google Play y a la App Store.</p>
+      </div>
+      <div class="lista-juegos">
+        <a class="ranura" href="/001-sort/">
+          <img class="icono" src="001-sort/img/icono.webp" alt="Ícono de Tidy Sort" width="120" height="120">
+          <h3>Tidy Sort</h3>
+          <p>Ordena, combina y decora · En prueba interna · Próximamente</p>
+        </a>
+        <a class="ranura" href="/003-blockalipsis/">
+          <img class="icono" src="003-blockalipsis/img/icono.webp" alt="Ícono de Blockalipsis" width="120" height="120">
+          <h3>Blockalipsis</h3>
+          <p>Puzzle de bloques · En prueba interna · Próximamente</p>
+        </a>
       </div>
     </section>
   </div>
