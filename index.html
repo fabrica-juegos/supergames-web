@@ -73,6 +73,8 @@
     background:conic-gradient(var(--sol) 0 25%,var(--chicle) 0 50%,var(--menta) 0 75%,var(--cobalto) 0);
     border:3px solid var(--blanco)}
   .ranura h3{font-size:26px}
+  .tarjeta-juego{display:block;color:inherit;text-decoration:none;border-style:solid}
+  .tarjeta-juego img.icono{display:block;background:none;object-fit:cover}
   .ranura p{margin:8px 0 0;opacity:.8}
 
   /* ---------- Privacidad ---------- */
@@ -169,13 +171,13 @@
     <section class="seccion" aria-labelledby="t-juegos">
       <div>
         <h2 id="t-juegos">Nuestros juegos</h2>
-        <p class="intro">Estamos terminando el primero. Cuando salga, lo vas a encontrar aquí con sus enlaces a Google Play y a la App Store.</p>
+        <p class="intro">Juegos tranquilos, sin pagar para ganar. Pronto con sus enlaces a Google Play y a la App Store.</p>
       </div>
-      <div class="ranura">
-        <div class="icono" aria-hidden="true"></div>
-        <h3>Nuestro primer juego</h3>
-        <p>En desarrollo para Android y iPhone</p>
-      </div>
+      <a class="ranura tarjeta-juego" href="/001-tidy-sort/">
+        <img class="icono" src="/001-tidy-sort/img/icono.webp" alt="Ícono de Tidy Sort" width="120" height="120">
+        <h3>Tidy Sort</h3>
+        <p>Puzzle de ordenar · Android y iPhone: próximamente</p>
+      </a>
     </section>
   </div>
 
