@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blockalipsis · SuperGames</title>
+<meta name="description" content="Encaja bloques, frena meteoritos y devuélvele el color a 10 islas flotantes. Gratis en Google Play.">
+<meta property="og:title" content="Blockalipsis">
+<meta property="og:description" content="Encaja bloques, frena meteoritos y devuélvele el color a 10 islas flotantes.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/pcsb/AEecpha4sax32plhCgvV0z35Z4hWmpUmHgYH_55tT8WxwbtDWBEYr1MaB4xK9hWEgxyJ98VzohoQ9ywAgIfUcCJiOyV9rc6kD0c=w1024">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--cobalto:#2B3BFF;--sol:#FFD23F;--tinta:#1A1446;--lila:#EEF0FF;--blanco:#fff;
+    --borde:3px solid var(--tinta);--sombra:6px 6px 0 var(--tinta);--titulo:"Dela Gothic One",system-ui,sans-serif;--texto:"Lexend",system-ui,sans-serif;
+    --color-juego:#B9A9FF}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:var(--texto);font-size:17px;line-height:1.6;color:var(--tinta);background:var(--lila)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--cobalto);outline-offset:3px;border-radius:6px}
+  h1,h2{font-family:var(--titulo);font-weight:400;line-height:1.05;margin:0}
+  h3{font-size:20px;margin:28px 0 6px}
+  .texto{max-width:68ch}
+  .texto ul{margin:0;padding-left:22px}
+  .barra{max-width:1120px;margin:0 auto;padding:22px 24px}
+  .volver{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:16px;background:var(--blanco);padding:8px 16px;border:var(--borde);border-radius:999px;box-shadow:3px 3px 0 var(--tinta)}
+  .volver:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--tinta)}
+  .hero{background:var(--color-juego);border-bottom:var(--borde)}
+  .hero-cuerpo{max-width:1120px;margin:0 auto;padding:24px 24px 64px;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center}
+  .icono{width:160px;height:160px;border-radius:36px;border:var(--borde);box-shadow:var(--sombra)}
+  h1{font-size:clamp(36px,7vw,88px);color:var(--sol);-webkit-text-stroke:2px var(--tinta);paint-order:stroke fill;text-shadow:4px 4px 0 var(--tinta)}
+  .bajada{font-size:20px;max-width:46ch;margin:12px 0 24px}
+  .boton{display:inline-block;background:var(--sol);font-weight:700;text-decoration:none;padding:12px 22px;border:var(--borde);border-radius:14px;box-shadow:var(--sombra)}
+  .seccion{max-width:1120px;margin:0 auto;padding:72px 24px}
+  .seccion+.seccion{padding-top:0}
+  .seccion h2{font-size:clamp(30px,4vw,44px);margin-bottom:24px}
+  .capturas{display:flex;gap:20px;overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory}
+  .capturas img{height:520px;width:auto;border-radius:24px;border:var(--borde);box-shadow:var(--sombra);scroll-snap-align:start}
+  .datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:40px}
+  .datos div{background:var(--blanco);border:var(--borde);border-radius:18px;padding:20px}
+  footer{max-width:1120px;margin:0 auto;padding:32px 24px;display:flex;flex-wrap:wrap;gap:20px;font-size:15px}
+  @media (max-width:700px){.hero-cuerpo{grid-template-columns:1fr}.icono{width:112px;height:112px}.capturas img{height:420px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="barra"><a class="volver" href="https://supergames.supertools.cl/#juegos">← Volver a SuperGames</a></div>
+  <div class="hero-cuerpo">
+    <img class="icono" src="https://lh3.googleusercontent.com/pcsb/AEecphbBxAaBA7yZXz_0Dy0Lz1ybeGLnx6pE1NSdZR7yILnS5IclvtYzeMtK8HQqFSwhZgmGI-_P-mKjy5utwmWwqqZmSXiYyQ=w320-rw" alt="Ícono de Blockalipsis" width="160" height="160">
+    <div>
+      <h1>Blockalipsis</h1>
+      <p class="bajada">Encaja bloques, frena meteoritos y devuélvele el color a 10 islas flotantes.</p>
+      <a class="boton" href="https://play.google.com/store/apps/details?id=cl.supergames.blockalipsis">Descargar en Google Play</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="seccion" aria-labelledby="t-capturas">
+    <h2 id="t-capturas">Así se juega</h2>
+    <div class="capturas" tabindex="0" role="region" aria-label="Capturas del juego">
+      <img src="https://lh3.googleusercontent.com/pcsb/AEecphbkOn5kNpSWqK_TZ0LAkrozoYBQ07hC48U-2iDnnYtl_5Fk7nZIsXkvuC4nFUCk8YWwj-Nlh-828CxTvbU0_C1voRrAuhU=w540-rw" alt="¡Destruye los meteoritos antes de que caigan!" loading="lazy" width="540" height="960">
+      <img src="https://lh3.googleusercontent.com/pcsb/AEecphYUn4QQd8pyuBdqa4E94xyvYorx8Y-lXCTZ0hOgdEKPaq_7wmXLunJ39veGH9PMHq8J4kRBW9jEoAjfbYSZr6LZTYRVgCY=w540-rw" alt="Encaja piezas y arma rachas" loading="lazy" width="540" height="960">
+      <img src="https://lh3.googleusercontent.com/pcsb/AEecphY_Y5R3d5_j-xJeFMwLc2V5mDtmbwcyZNdqDARoCXFphWXTHUOOioo25s0wdpxLmSTH1tSXnw7ue-ad_8D5ZiTfmGXKAfK0=w540-rw" alt="Devuelve el color a 10 islas" loading="lazy" width="540" height="960">
+      <img src="https://lh3.googleusercontent.com/pcsb/AEecphaRIU3pBHWwiEERwiiVGZaQrH0PAdba6q3_WXToIlCYdjqEW1GAALdxlJwI7xCID9FGEJtM0jr-mVysLcdTedk8OrLmsmj4=w540-rw" alt="Rompe el hielo y junta gemas" loading="lazy" width="540" height="960">
+      <img src="https://lh3.googleusercontent.com/pcsb/AEecphZAv91LJrOWBbFeVI4iTHV3XLY6X3M4OvZc-AAJOxi_DcCkc5w0hLTX1r-nSWyiTvAlmbNaPe89dWe8nZ4EdpM0tK0_iG1S=w540-rw" alt="200 niveles y modo infinito" loading="lazy" width="540" height="960">
+      <img src="https://lh3.googleusercontent.com/pcsb/AEecphb5E9guQuRnbrL4_h7HL2QgmyvnQUQn50NBUGMZCYBE3cLyapCVXjUsqG0zPh2ZcYQDqhsnW-bh1T9yop1olJZBOH-kQNI=w540-rw" alt="Cuatro estilos de bloques" loading="lazy" width="540" height="960">
+    </div>
+  </section>
+  <section class="seccion" aria-labelledby="t-juego">
+    <h2 id="t-juego">El juego</h2>
+    <div class="texto">
+      <p>¡Llueven meteoritos! Las islas del cielo perdieron su color y tú puedes devolvérselo, bloque a bloque.</p>
+      <p>Arrastra piezas al tablero de 8×8, completa filas y columnas… y ojo con la marca roja: ahí va a caer un meteorito. Tienes cuatro jugadas para completar una línea que pase por ese lugar y destruirlo en el aire.</p>
+      <h3>Qué trae</h3>
+      <ul>
+        <li>200 niveles en 10 mundos: pradera, playa, bosque, desierto, volcán y más, hasta la luna.</li>
+        <li>Modo infinito para superar tu récord.</li>
+        <li>Un reto nuevo cada día y premios diarios.</li>
+        <li>Martillo, giro y cambio de piezas para salir de un apuro.</li>
+        <li>Cuatro estilos de bloques.</li>
+        <li>Se juega con un solo dedo, sin reloj y sin conexión.</li>
+        <li>36 idiomas.</li>
+      </ul>
+    </div>
+    <div class="datos">
+      <div><strong>Gratis</strong><br>Con anuncios solo entre partidas. Puedes quitarlos con una suscripción mensual opcional.</div>
+      <div><strong>Sin pagar para ganar</strong><br>Las monedas se ganan jugando: no se venden.</div>
+      <div><strong>Sin cuenta ni registro</strong><br>Tu progreso queda en tu teléfono.</div>
+      <div><strong>Edad</strong><br>Para mayores de 13 años.</div>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="https://supergames.supertools.cl/#juegos">← Todos los juegos</a>
+  <a href="https://supergames.supertools.cl/#privacidad">Privacidad</a>
+  <a href="mailto:soporte@supertools.cl?subject=Blockalipsis">Soporte: soporte@supertools.cl</a>
+  <span>© 2026 SuperGames, un estudio de <a href="https://supertools.cl">Supertools</a></span>
+</footer>
+</body>
+</html>
