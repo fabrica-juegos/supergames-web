@@ -7,3 +7,5 @@ El sitio `supergames` en vivo se publica con update_site y REEMPLAZA todo: manda
 Esos cuatro juegos viven dentro de la web principal porque la cuenta tiene 20 sitios. Sus imágenes (`<juego>/img/`) se sirven desde la rama main por cdn.jsdelivr.net: update_site solo acepta texto.
 
 `index.html` es la portada en vivo. `supertools/supergames-portada.html` es un enlace a ese mismo archivo: se edita uno solo.
+
+El hosting no abre `/juego/` (muestra la portada): se enlaza a `/juego/index.html`, y un script al inicio de la portada redirige la dirección corta.
