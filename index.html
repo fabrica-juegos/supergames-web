@@ -68,13 +68,17 @@
 
   .juegos{background:var(--tinta);color:var(--blanco)}
   .juegos .seccion{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .juegos .seccion>div{grid-column:1/-1}
+  .juego-tarjeta{display:block;text-decoration:none;color:inherit;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.45);border-radius:28px;padding:16px 16px 24px;transition:transform .15s}
+  .juego-tarjeta:hover{transform:translateY(-4px)}
+  .juego-tarjeta img{width:100%;height:auto;border-radius:18px;display:block;margin-bottom:16px}
+  .juego-tarjeta h3{font-size:26px;margin:0 8px}
+  .juego-tarjeta p{margin:8px 8px 0;opacity:.85}
   .ranura{border:3px dashed rgba(255,255,255,.45);border-radius:28px;padding:40px;text-align:center}
   .ranura .icono{width:120px;height:120px;margin:0 auto 20px;border-radius:28px;
     background:conic-gradient(var(--sol) 0 25%,var(--chicle) 0 50%,var(--menta) 0 75%,var(--cobalto) 0);
     border:3px solid var(--blanco)}
   .ranura h3{font-size:26px}
-  .tarjeta-juego{display:block;color:inherit;text-decoration:none;border-style:solid}
-  .tarjeta-juego img.icono{display:block;background:none;object-fit:cover}
   .ranura p{margin:8px 0 0;opacity:.8}
 
   /* ---------- Privacidad ---------- */
@@ -129,7 +133,6 @@
     <nav aria-label="Secciones">
       <a href="#juegos">Juegos</a>
       <a href="#privacidad">Privacidad</a>
-      <a href="#terminos">Términos</a>
       <a href="#soporte">Soporte</a>
     </nav>
   </div>
@@ -154,7 +157,7 @@
     <div class="reglas">
       <article class="sticker">
         <h3>Nadie paga para ganar</h3>
-        <p>Lo que se compra es opcional: colores, estelas, el pase de temporada o quitar los anuncios. Las ventajas se ganan jugando.</p>
+        <p>Lo que se compra es opcional: monedas para ayudas, cosméticos o quitar los anuncios. Ningún nivel te obliga a pagar.</p>
       </article>
       <article class="sticker">
         <h3>Anuncios con modales</h3>
@@ -171,12 +174,82 @@
     <section class="seccion" aria-labelledby="t-juegos">
       <div>
         <h2 id="t-juegos">Nuestros juegos</h2>
-        <p class="intro">Juegos tranquilos, sin pagar para ganar. Pronto con sus enlaces a Google Play y a la App Store.</p>
+        <p class="intro">Juegos cortos para jugar en cualquier parte, gratis y sin trampas. Cada juego tiene su página con capturas y enlaces a las tiendas.</p>
       </div>
-      <a class="ranura tarjeta-juego" href="/001-tidy-sort/">
-        <img class="icono" src="/001-tidy-sort/img/icono.webp" alt="Ícono de Tidy Sort" width="120" height="120">
+      <a class="juego-tarjeta" href="https://tidysort.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/Q3fVrGokhiTgWB_Kzv1zheRtTenY_PEh5qE3pwLE29ITBrT1BxC073_PIp782MvspmM=w800-rw" alt="Tidy Sort" width="800" height="391" loading="lazy">
         <h3>Tidy Sort</h3>
-        <p>Puzzle de ordenar · Android y iPhone: próximamente</p>
+        <p>Ordena gemas por color en tubos. 300 niveles y 15 mundos. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://quadraspace.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/fUt6jTOpmX-Jfw5FmCazcDKaEDMKqy6Irf7eCh_CNelBc-81eBzG678KHIjt7Q2nMDY=w800-rw" alt="Quadra Space" width="800" height="391" loading="lazy">
+        <h3>Quadra Space</h3>
+        <p>Las piezas caen hacia un planeta. Gíralo, cierra anillos de cristal y conquista 5 mundos. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://blockalipsis.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/pcsb/AEecpha4sax32plhCgvV0z35Z4hWmpUmHgYH_55tT8WxwbtDWBEYr1MaB4xK9hWEgxyJ98VzohoQ9ywAgIfUcCJiOyV9rc6kD0c=w800-rw" alt="Blockalipsis" width="800" height="391" loading="lazy">
+        <h3>Blockalipsis</h3>
+        <p>Encaja bloques, frena meteoritos y devuélvele el color a 10 islas flotantes. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://palabrasenfichas.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/pcsb/AEecphY7QzBJ8x3Wuz5MBWRFMtSktqLCtqpMbz3ubTFE-ojQ3YhKlOqOIO829h_SdwOQKLMcdplbtigmB57oXrQIVj6E9wEPWAUo=w800-rw" alt="Palabras en fichas" width="800" height="391" loading="lazy">
+        <h3>Palabras en fichas</h3>
+        <p>Desliza, forma palabras y construye 10 islas en 3D. Sin reloj y sin perder. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://waifus.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/xrvMAyC-0ORCMf21fUlOjTI1EabraPaJ8L7VhzVA3TlQGOvyu1k6B3eccU1WHfscemU=w800-rw" alt="Waifus: Guardianas de la Isla" width="800" height="391" loading="lazy">
+        <h3>Waifus: Guardianas de la Isla</h3>
+        <p>Fusiona guardianas, domina la marea y defiende el faro en 500 niveles y 10 mundos. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://sudokupelusa.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/pcsb/AEecphbbv_WK8aWaECqMzRhk39RA-4TCVe6BBA9SiVlOQqTFG0o4XKx0qO_gJb_OdZWdv_eseOPrVgBMt9v2tANtFcCD14Oea0z5=w800-rw" alt="Sudoku Pelusa" width="800" height="391" loading="lazy">
+        <h3>Sudoku Pelusa</h3>
+        <p>Sudoku tranquilo: 500 niveles y 50 gatitos por rescatar. Sin reloj ni vidas. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://enojones.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/pcsb/AEecphaJMz6KjqmsRPK7olBVtjYlS0bJuRy78JbYvawmbPt5S0bYUuDnY0WgNMwvZgB998U-GZb2XYEWk7MquIX7GGA9HiTL=w800-rw" alt="Los Enojones" width="800" height="391" loading="lazy">
+        <h3>Los Enojones</h3>
+        <p>500 acertijos traviesos y 50 monstruos gruñones. Hazlos reír sin enojarte tú. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://solitariohogar.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/pcsb/AEecphYK12SW4cvBAcYaVZUfP6-8ToiqPlYxB-7DIekeo3R73Z62_yHpijo8L-dZZR3x9FfW3fhWfiWsaLbJF9HmjXiUcAdA_Q=w800-rw" alt="Solitario del Hogar" width="800" height="391" loading="lazy">
+        <h3>Solitario del Hogar</h3>
+        <p>Solitario clásico con cartas grandes: 500 partidas que siempre se pueden ganar. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://mahjonghogar.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/pcsb/AEecphbgd7LdNLCV976JD-jcDX5t3Q2zl0mMXt1t_xVYria-YP8FZZCFku8HqoBi6OrHg-GfWwmucL0tLCQ51CiUH-3knEyEkJ4=w800-rw" alt="Mahjong del Hogar" width="800" height="391" loading="lazy">
+        <h3>Mahjong del Hogar</h3>
+        <p>Mahjong clásico con fichas grandes: 500 tableros que siempre tienen solución. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://agujalana.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/pcsb/AEecphYUqsuQh8BWyuN9WXMpf-CGbzAf1ZoOgMqdlw39om0XHZv4zX5PYeEgAf33n_mv-YXwdLEpovJpM2vEepIUNg390Wmsw_M=w800-rw" alt="Aguja y Lana" width="800" height="391" loading="lazy">
+        <h3>Aguja y Lana</h3>
+        <p>Une hilos y botones, teje a 50 amigos de lana y relájate en 500 niveles. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://anillos.supertools.cl">
+        <img src="https://lh3.googleusercontent.com/uagIdAIpjxjs3GlDVCUyx5mMOaRafMhBlDKVFhHqneYXlUyR1Ukfjb85RrAZdHsUO_c=w800-rw" alt="Anillos" width="800" height="391" loading="lazy">
+        <h3>Anillos</h3>
+        <p>Gira los anillos y deja las gemas iguales en línea, del centro al borde. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://play.google.com/store/apps/details?id=cl.supergames.embudoautos">
+        <img src="https://lh3.googleusercontent.com/GkCHZFI8qGrbsuzmox8HmbuWhytHlvGaa0Tf3sRJl-SCdPkTYommMWOWIqBK5TgXxVUF=w800-rw" alt="Embudo Autos" width="800" height="391" loading="lazy">
+        <h3>Embudo Autos</h3>
+        <p>Saca los autos del estacionamiento y lleva a cada pasajero en el de su color. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://play.google.com/store/apps/details?id=cl.supergames.nudos">
+        <img src="https://lh3.googleusercontent.com/05RiAycTlxvXK-6BAf7eeNBlOaVYhW6Pn-bi644X4OO6HkUAbpFPNikF8xEypdX1Qw=w800-rw" alt="Nudos" width="800" height="391" loading="lazy">
+        <h3>Nudos</h3>
+        <p>Mueve las puntas, desenreda 500 nudos de sogas y llena tu barco. Sin reloj. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://play.google.com/store/apps/details?id=cl.supergames.cintafluye">
+        <img src="https://lh3.googleusercontent.com/Wkf_YPP9LPAKKS_lD95GH98P2uBwAH13BkunhAbYSExSV_nzLe1TttR-O49Ksdmvv7g=w800-rw" alt="Cinta Fluye" width="800" height="391" loading="lazy">
+        <h3>Cinta Fluye</h3>
+        <p>Manda cajas por la cinta, junta dulces por color y arma tu dulcería. Sin reloj. Ya en Google Play.</p>
+      </a>
+      <a class="juego-tarjeta" href="https://play.google.com/store/apps/details?id=cl.supergames.destornilla">
+        <img src="https://lh3.googleusercontent.com/RXtTANyyCvqKOX_XEFqlcESwV9gcfGOmd3wNbDm9lKhvu5kG1xaF8-qTaM2993f3hA=w800-rw" alt="Destornilla" width="800" height="391" loading="lazy">
+        <h3>Destornilla</h3>
+        <p>Saca los tornillos en orden y desarma 500 figuras de madera. Sin reloj. Ya en Google Play.</p>
       </a>
     </section>
   </div>
@@ -241,14 +314,16 @@
     </article>
   </section>
 
-<section class="seccion legal" id="terminos" aria-labelledby="t-terminos">
+  <section class="seccion legal" id="terminos" aria-labelledby="t-terminos">
     <nav class="indice" aria-label="Índice de los términos">
       <p>En estos términos</p>
       <ol>
         <li><a href="#t-aceptacion">Aceptación</a></li>
         <li><a href="#t-licencia">Licencia de uso</a></li>
-        <li><a href="#t-compras">Compras</a></li>
+        <li><a href="#t-suscripcion">Suscripción «Sin anuncios»</a></li>
+        <li><a href="#t-compras">Otras compras</a></li>
         <li><a href="#t-anuncios">Anuncios</a></li>
+        <li><a href="#t-progreso">Tu progreso</a></li>
         <li><a href="#t-prohibido">Lo que no está permitido</a></li>
         <li><a href="#t-propiedad">Propiedad intelectual</a></li>
         <li><a href="#t-disponibilidad">Disponibilidad</a></li>
@@ -260,44 +335,58 @@
     </nav>
     <article class="documento">
       <h2 id="t-terminos">Términos de uso</h2>
-      <p class="fecha">Última actualización: 12 de diciembre de 2026</p>
-      <p>Estos términos aplican a los juegos de SuperGames, un estudio de <strong>Supertools</strong> (Chile). Son juegos gratis, con anuncios y una compra opcional para quitarlos.</p>
+      <p class="fecha">Última actualización: 29 de diciembre de 2026</p>
+      <p>Estos términos aplican a los juegos de SuperGames, un estudio de <strong>Supertools</strong> (Rozas Digital SpA, Chile). Los juegos son gratis, tienen anuncios y ofrecen compras opcionales.</p>
 
       <h3 id="t-aceptacion">Aceptación</h3>
-      <p>Si descargas o usas nuestros juegos, aceptas estos términos. Si no estás de acuerdo, no los uses.</p>
+      <p>Si descargas o usas nuestros juegos, aceptas estos términos. Si no estás de acuerdo, no los uses. Los juegos son para mayores de 13 años. Si eres menor de edad, pide permiso a tu madre, padre o tutor antes de comprar.</p>
 
       <h3 id="t-licencia">Licencia de uso</h3>
-      <p>Te damos una licencia personal, no comercial y no transferible para jugar. El juego es para ti. No puedes venderlo, alquilarlo ni usarlo para ganar dinero.</p>
+      <p>Te damos una licencia personal, no comercial y no transferible para jugar. No puedes vender ni alquilar los juegos.</p>
 
-      <h3 id="t-compras">Compras dentro del juego</h3>
-      <p>Puedes quitar los anuncios con un pago único de US$2.99 o, en algunos juegos, con una suscripción mensual «Sin anuncios» de US$2.99 que se renueva sola hasta que la canceles en tu tienda. La compra la procesa Google Play o App Store, según tu tienda.</p>
+      <h3 id="t-suscripcion">Suscripción «Sin anuncios»</h3>
       <ul>
-        <li>Los reembolsos se piden y se resuelven según la política de cada tienda.</li>
-        <li>Si cambias de teléfono, usa «Restaurar compras» dentro del juego.</li>
-        <li>Nunca vendemos ventajas para ganar. Solo vendemos quitar los anuncios.</li>
+        <li>Quita los anuncios que aparecen solos. Los anuncios con premio siguen disponibles, y solo los ves si tú los eliges.</li>
+        <li>Cuesta US$2.99 al mes o su equivalente en tu moneda. El precio que vale es el que muestra la tienda antes de confirmar.</li>
+        <li>Se renueva sola cada mes hasta que la canceles.</li>
+        <li>Puedes cancelarla cuando quieras en las suscripciones de tu tienda. Sigue activa hasta el final del mes que ya pagaste. Borrar el juego no la cancela.</li>
+        <li>Cada suscripción vale para un solo juego.</li>
+        <li>Si antes compraste «Quitar anuncios» con un pago único, lo conservas y no tienes que suscribirte.</li>
+      </ul>
+
+      <h3 id="t-compras">Otras compras</h3>
+      <p>Algunos juegos venden monedas o paquetes con monedas y ayudas. Son opcionales: ningún nivel te obliga a pagar.</p>
+      <ul>
+        <li>Las monedas y ayudas solo sirven dentro del juego. No se cambian por dinero ni se traspasan a otro juego.</li>
+        <li>El pago lo procesa la tienda donde descargaste el juego (Google Play o App Store). Nosotros no vemos los datos de tu tarjeta.</li>
+        <li>Los reembolsos se piden en la tienda, según su política y sin afectar los derechos que te da la ley.</li>
+        <li>Si cambias de teléfono, usa «Restaurar compras» para recuperar la suscripción y las compras permanentes. Las monedas no se recuperan.</li>
       </ul>
 
       <h3 id="t-anuncios">Anuncios</h3>
-      <p>Los juegos muestran anuncios de Google AdMob. Los anuncios de recompensa son opcionales: tú decides verlos para ganar algo extra. Si compras «Quitar anuncios», ya no verás publicidad.</p>
+      <p>Los juegos muestran anuncios de Google AdMob. Los anuncios con premio son opcionales: tú decides si los ves para ganar algo extra. En la <a href="#privacidad">política de privacidad</a> explicamos qué datos usan.</p>
+
+      <h3 id="t-progreso">Tu progreso</h3>
+      <p>Tu progreso y tus monedas se guardan solo en tu teléfono. Si borras el juego o sus datos, se pierden y no podemos recuperarlos.</p>
 
       <h3 id="t-prohibido">Lo que no está permitido</h3>
       <ul>
-        <li>Usar trampas, hacks o modificadores del juego.</li>
-        <li>Hacer ingeniería inversa, descompilar o copiar el juego.</li>
-        <li>Usar el juego para fines ilegales o dañar a otras personas.</li>
+        <li>Usar trampas o versiones modificadas del juego.</li>
+        <li>Copiar, descompilar o redistribuir el juego, salvo que la ley lo permita.</li>
+        <li>Usar el juego para fines ilegales o para dañar a otras personas.</li>
       </ul>
 
       <h3 id="t-propiedad">Propiedad intelectual</h3>
-      <p>Los juegos, el arte, la música y los nombres son nuestros. Puedes jugar y disfrutar, pero no copies ni reuses nuestro material sin permiso.</p>
+      <p>Los juegos, su arte, su música y sus nombres son nuestros o los usamos con licencia. No los copies ni los reutilices sin permiso.</p>
 
       <h3 id="t-disponibilidad">Disponibilidad</h3>
-      <p>El juego se entrega «tal cual». Podemos cambiarlo, actualizarlo o dejar de ofrecerlo en cualquier momento, sin aviso.</p>
+      <p>Podemos cambiar, actualizar o dejar de ofrecer un juego. Si dejamos de ofrecer uno con suscripciones activas, avisaremos en esta página y detendremos las renovaciones.</p>
 
       <h3 id="t-responsabilidad">Responsabilidad</h3>
-      <p>En la medida que la ley permita, nuestra responsabilidad máxima es lo que pagaste por el juego en los últimos 12 meses. Esto no limita lo que no se puede limitar según la ley chilena, incluida la Ley 19.496 del Consumidor.</p>
+      <p>Trabajamos para que los juegos funcionen bien, pero no podemos asegurar que nunca tengan errores. Nada en estos términos limita los derechos que te da la ley chilena, incluida la Ley 19.496 de protección de los consumidores, ni los que te dé la ley del país donde vives.</p>
 
       <h3 id="t-ley">Ley aplicable</h3>
-      <p>Estos términos se rigen por las leyes de Chile.</p>
+      <p>Estos términos se rigen por las leyes de Chile, sin quitarte la protección que te dé la ley del país donde vives.</p>
 
       <h3 id="t-cambios">Cambios</h3>
       <p>Si cambiamos estos términos, publicaremos la nueva versión en esta página con su fecha.</p>
@@ -320,7 +409,7 @@
 
 <footer>
   <span>© 2026 SuperGames, un estudio de <a href="https://supertools.cl">Supertools</a></span>
-  <span>Hecho en Chile</span>
+  <span><a href="#terminos">Términos</a> · Hecho en Chile</span>
 </footer>
 
 <script>
