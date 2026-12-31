@@ -8,21 +8,21 @@ S = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else R / ".trabajo/sitio-jueg
 BASE = "https://juegos.supertools.cl"
 # dirección: carpeta, paquete, color
 JUEGOS = {
- "tidysort": ("001-sort", "cl.supergames.tidysort"), "waifus": ("002-waifus", "cl.supertools.waifus"),
- "blockalipsis": ("003-blockalipsis", "cl.supergames.blockalipsis"), "palabrasenfichas": ("004-palabras", "cl.supergames.palabrasenfichas"),
- "quadraspace": ("005-quadra", "com.supertools.quadraspace"), "sudokupelusa": ("006-sudoku-pelusa", "cl.supergames.sudokupelusa"),
- "enojones": ("007-enojones", "cl.supergames.enojones"), "agujalana": ("008-aguja-lana", "cl.supergames.agujalana"),
- "solitariohogar": ("009-solitario-hogar", "cl.supergames.solitariohogar"), "mahjonghogar": ("010-mahjong-hogar", "cl.supergames.mahjonghogar"),
- "anillos": ("011-anillos", "cl.supergames.anillos"), "embudoautos": ("012-embudo-autos", "cl.supergames.embudoautos"),
- "nudos": ("013-nudos", "cl.supergames.nudos"), "cintafluye": ("014-cinta-fluye", "cl.supergames.cintafluye"),
- "destornilla": ("015-destornilla", "cl.supergames.destornilla"), "orugas": ("016-orugas", "cl.supergames.orugas"),
- "lucecitas": ("017-lucecitas", "cl.supergames.lucecitas"), "gotitas": ("018-gotitas", "cl.supergames.gotitas"),
- "mosaicos": ("019-mosaicos", "cl.supergames.mosaicos"),
+ "tidysort": ("001-sort", "cl.supergames.tidysort", "#ff2bd6"), "waifus": ("002-waifus", "cl.supertools.waifus", "#7FD8F2"),
+ "blockalipsis": ("003-blockalipsis", "cl.supergames.blockalipsis", "#B9A9FF"), "palabrasenfichas": ("004-palabras", "cl.supergames.palabrasenfichas", "#7CC8FF"),
+ "quadraspace": ("005-quadra", "com.supertools.quadraspace", "#1fc7e8"), "sudokupelusa": ("006-sudoku-pelusa", "cl.supergames.sudokupelusa", "#FFA24A"),
+ "enojones": ("007-enojones", "cl.supergames.enojones", "#ff4d4d"), "agujalana": ("008-aguja-lana", "cl.supergames.agujalana", "#C2356A"),
+ "solitariohogar": ("009-solitario-hogar", "cl.supergames.solitariohogar", "#0F7A5A"), "mahjonghogar": ("010-mahjong-hogar", "cl.supergames.mahjonghogar", "#C2413A"),
+ "anillos": ("011-anillos", "cl.supergames.anillos", "#B79BFF"), "embudoautos": ("012-embudo-autos", "cl.supergames.embudoautos", "#FFB35C"),
+ "nudos": ("013-nudos", "cl.supergames.nudos", "#7FC4FF"), "cintafluye": ("014-cinta-fluye", "cl.supergames.cintafluye", "#FF9EC7"),
+ "destornilla": ("015-destornilla", "cl.supergames.destornilla", "#8FE0A8"), "orugas": ("016-orugas", "cl.supergames.orugas", "#8EE07A"),
+ "lucecitas": ("017-lucecitas", "cl.supergames.lucecitas", "#C9A6FF"), "gotitas": ("018-gotitas", "cl.supergames.gotitas", "#7FD4FF"),
+ "mosaicos": ("019-mosaicos", "cl.supergames.mosaicos", "#FFB27A"),
 }
 CLAVES = "idioma todos bajar capturas datos precio gratis sin_anuncios suscripcion plataforma edad estudio mas privacidad soporte titulo_inicio bajada_inicio".split()
 # ruta: idioma de la ficha de Play, columna de los titulares, textos en el orden de CLAVES
 IDIOMAS = {
- "es": ("es-419", "keys", "Español|Todos los juegos|Descargar gratis en Google Play|Así se ve|Datos del juego|Precio|Gratis, con anuncios|Sin anuncios|Suscripción mensual opcional|Plataforma|Edad|Estudio|Más juegos|Privacidad|Soporte|Juegos gratis para Android: puzles, solitario y mahjong|Juegos gratis para celular hechos en Chile por SuperGames. Puzles, sudoku, solitario, mahjong y defensa de torres. Las monedas se ganan jugando y nadie paga para ganar."),
+ "es": ("es-419", "keys", "Español|Todos los juegos|Descargar gratis en Google Play|Así se ve|Datos del juego|Precio|Gratis, con anuncios|Sin anuncios|Suscripción mensual opcional|Plataforma|Edad|Estudio|Más juegos|Privacidad|Soporte|Juegos gratis para Android: puzles, solitario y mahjong|Juegos gratis para celular hechos en Chile por SuperGames. Puzles, sudoku, solitario, mahjong y defensa de torres. Ningún nivel te obliga a pagar."),
  "en": ("en-US", "en", "English|All games|Get it free on Google Play|What it looks like|Game facts|Price|Free, with ads|No ads|Optional monthly subscription|Platform|Age|Studio|More games|Privacy|Support|Free Android games: puzzles, solitaire and mahjong|Free mobile games made in Chile by SuperGames. Puzzles, sudoku, solitaire, mahjong and tower defense. No pay-to-win."),
  "pt": ("pt-BR", "pt_BR", "Português|Todos os jogos|Baixar grátis no Google Play|Veja como é|Dados do jogo|Preço|Grátis, com anúncios|Sem anúncios|Assinatura mensal opcional|Plataforma|Idade|Estúdio|Mais jogos|Privacidade|Suporte|Jogos grátis para Android: puzzles, paciência e mahjong|Jogos grátis para celular feitos no Chile pela SuperGames. Puzzles, sudoku, paciência, mahjong e defesa de torres. Ninguém paga para ganhar."),
  "fr": ("fr-FR", "fr", "Français|Tous les jeux|Télécharger gratuitement sur Google Play|À quoi ça ressemble|Fiche du jeu|Prix|Gratuit, avec publicités|Sans publicité|Abonnement mensuel facultatif|Plateforme|Âge|Studio|Autres jeux|Confidentialité|Assistance|Jeux gratuits pour Android : puzzles, solitaire et mahjong|Jeux mobiles gratuits créés au Chili par SuperGames. Puzzles, sudoku, solitaire, mahjong et tower defense. Personne ne paie pour gagner."),
@@ -50,11 +50,10 @@ def primero(*ps):
     return next((p for p in ps if p.exists()), None) or sys.exit(f"no está {ps}")
 
 def cargar(slug):
-    carpeta, pkg = JUEGOS[slug]; J = R / "juegos" / carpeta
+    carpeta, pkg, color = JUEGOS[slug]; J = R / "juegos" / carpeta
     f = json.loads(primero(J / "ficha/listings.json", J / "ficha/play/v2/ficha.json", J / "ficha/play/ficha.json").read_text())
     tit = next((p for p in (J / "ficha/titulares.csv", J / "ficha/play/titulares.csv") if p.exists()), None)
-    vieja = primero(R / f"comun/web/{slug}/index.html", R / f"comun/web/supertools/{slug}.html").read_text()
-    return dict(slug=slug, pkg=pkg, f=f, tit=list(csv.DictReader(open(tit))) if tit else [], color=re.search(r"--color-juego:(#\w+)", vieja)[1],
+    return dict(slug=slug, pkg=pkg, f=f, tit=list(csv.DictReader(open(tit))) if tit else [], color=color,
         icono=primero(J / "entregas/ficha/icono-512.png", J / "ficha/play/icono-play-512.png", J / "ficha/icono-play-512.png"),
         dest=primero(J / "entregas/ficha/destacado-1024x500.png", J / "ficha/play/destacado.png", J / "ficha/play/grafico-destacado-1024x500.png"),
         caps=primero(J / "entregas/ficha/capturas", J / "entregas/tienda-v2/capturas", J / "entregas/tienda/capturas", J / "ficha/play/capturas"))
@@ -153,7 +152,7 @@ def juego(l, j, vecinos):
 <div class="hero-cuerpo">
 <img class="icono" src="/img/{s}/icono.webp" alt="{e(nombre.strip())}" width="160" height="160">
 <div>
-<h1>{e(nombre.strip())}{f'<small>{e(bajo.strip())}</small>' if bajo else ''}</h1>
+<h1>{e(nombre.strip())}{f' <small>{e(bajo.strip())}</small>' if bajo else ''}</h1>
 <p class="bajada">{e(f['shortDescription'])}</p>
 <a class="boton" href="{baja}">{u['bajar']}</a>
 </div>
@@ -220,6 +219,8 @@ for r in rutas:
     x += [f"<url><loc>{BASE}/{l}/{r}</loc>{al}</url>" for l in IDIOMAS]
 (S / "sitemap.xml").write_text("\n".join(x + ["</urlset>"]))
 (S / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+INDEXNOW = "fd6fe37ec8069cc13c6857639f762809"  # pública: solo prueba a Bing que el sitio es nuestro
+(S / f"{INDEXNOW}.txt").write_text(INDEXNOW)
 (S / "404.html").write_text(f'<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>404 | SuperGames</title><link rel="stylesheet" href="/juego.css"><main class="seccion"><h2>404</h2><p>Esta página no existe. This page does not exist.</p><a class="boton" href="/es/">Ver los juegos</a> <a class="boton" href="/en/">See the games</a></main></html>')
 
 # revisión: títulos únicos, largos, enlaces e imágenes que existen, JSON válido

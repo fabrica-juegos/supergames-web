@@ -1,13 +1,6 @@
-# supergames-web
-Web del estudio SuperGames: https://supergames.supertools.cl
-Deploy via Supertools (deploy_github). index.html es la web; app-ads.txt es la linea de AdMob.
-
-El sitio `supergames` en vivo se publica con update_site y REEMPLAZA todo: mandar siempre en `files` app-ads.txt, robots.txt, css/juego.css y `<juego>/index.html` de embudoautos, nudos, cintafluye, destornilla, orugas, lucecitas, gotitas y mosaicos (los de esta carpeta), o se borran.
-
-Esos ocho juegos viven dentro de la web principal porque la cuenta tiene 20 sitios. Sus imágenes (`<juego>/img/`) se sirven desde la rama main por cdn.jsdelivr.net: update_site solo acepta texto.
-
-`index.html` es la portada en vivo. `supertools/supergames-portada.html` es un enlace a ese mismo archivo: se edita uno solo.
-
-El hosting no abre `/juego/` (muestra la portada): se enlaza a `/juego/index.html`, y un script al inicio de la portada redirige la dirección corta.
-
-Página de un juego nuevo: `python3 comun/web/paginas.py NNN-slug:#COLOR` (molde: nudos).
+# Web de los juegos
+- **https://juegos.supertools.cl**: la web de los juegos en 12 idiomas. La arma `sitio.py` con los textos y capturas de la ficha de Play, y la sube `publicar.sh` al VPS games-supertools (contenedor `web-juegos`, solo lectura, puerto 8080).
+  - Juego nuevo: una línea en `JUEGOS` de `sitio.py` y `comun/web/publicar.sh`. Idioma nuevo: una línea en `IDIOMAS`.
+  - Al cambiar una ficha en Play, actualizar también `ficha/listings.json` del juego y volver a publicar.
+- **https://supergames.supertools.cl**: portada del estudio, privacidad, términos y `app-ads.txt` (sin ese archivo AdMob deja de pagar). Vive en Supertools Hosting y se publica con `update_site`, que REEMPLAZA todo: mandar `index.html` y en `files` `app-ads.txt`, `robots.txt`, `sitemap.xml` y las 8 páginas `<juego>/index.html` de esta carpeta, que redirigen a la web nueva.
+- `supertools/*.html`: las redirecciones de los 10 sitios sueltos (`tidysort.supertools.cl`, etc.).
